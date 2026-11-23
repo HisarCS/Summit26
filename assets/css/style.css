@@ -88,7 +88,7 @@ button { font: inherit; color: inherit; }
 }
 .nav__brand { display: flex; align-items: center; gap: 14px; text-decoration: none; flex: none; }
 @media (max-width: 1180px) { .nav__brand span { display: none; } }
-.nav__brand img { height: 20px; width: auto; }
+.nav__brand img { height: 34px; width: auto; }
 .nav__brand span {
   font-family: var(--f-display); font-weight: 700; letter-spacing: .14em; font-size: 12px;
   padding-left: 14px; border-left: 1px solid var(--line); white-space: nowrap;
