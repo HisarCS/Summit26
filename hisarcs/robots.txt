@@ -1,7 +1,0 @@
-User-Agent: *
-Allow: /
-Disallow: /member/
-Disallow: /research/edit/
-Disallow: /admin/
-
-Sitemap: https://hisarcs.github.io/Summit26/hisarcs/sitemap.xml
