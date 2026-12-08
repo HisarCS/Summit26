@@ -11,7 +11,7 @@
   const T = {
     en: {
       "reg.back": "Back to site", "reg.eyebrow": "Registration", "reg.title": "Take the <em>leap</em>",
-      "reg.lead": "Tell us who you are and pick the workshops you want to join on 18–19 December 2026. Seats in each workshop are limited.",
+      "reg.lead": "Tell us who you are and pick the workshops you want to join on 19 December 2026. Seats in each workshop are limited.",
       "reg.soonTitle": "Registration opens soon",
       "reg.soonText": "The form is ready, but we are not taking sign-ups yet. Follow @hisarcs to be the first to know.",
       "reg.first": "First name", "reg.last": "Last name", "reg.email": "Email", "reg.phone": "Phone",
@@ -35,7 +35,7 @@
     },
     tr: {
       "reg.back": "Siteye dön", "reg.eyebrow": "Kayıt", "reg.title": "Sen de <em>sıçra</em>",
-      "reg.lead": "Bize biraz kendinden bahset ve 18–19 Aralık 2026'da katılmak istediğin atölyeleri seç. Her atölyenin kontenjanı sınırlı.",
+      "reg.lead": "Bize biraz kendinden bahset ve 19 Aralık 2026'da katılmak istediğin atölyeleri seç. Her atölyenin kontenjanı sınırlı.",
       "reg.soonTitle": "Kayıtlar çok yakında açılıyor",
       "reg.soonText": "Form hazır ama kayıtlar henüz başlamadı. Haberin ilk olsun diye @hisarcs'ı takip et.",
       "reg.first": "Ad", "reg.last": "Soyad", "reg.email": "E-posta", "reg.phone": "Telefon",

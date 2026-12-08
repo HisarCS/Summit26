@@ -12,7 +12,7 @@
     en: {
       "hero.org": "Organised by", "ws.play": "Open playground",
       "ask.eyebrow": "Contact", "ask.title": "Got a <em>question?</em>", "ask.text": "Write to us about workshops, registration or anything else — we're happy to help.",
-      "ask.mail": "Email", "ask.phone": "Phone", "ft.org": "Organised by", "ft.prev": "Previous summits", "pg.label": "Playground",
+      "ask.mail": "Email", "ask.phone": "Phone", "ft.org": "Organised by", "ft.prev": "Previous summits", "pg.label": "Playground", "bk.label": "Workshop booklet", "bk.tr": "Turkish (PDF)", "bk.en": "English (PDF)", "gv.eyebrow": "Online guests", "gv.title": "Guest <em>talks</em>", "gv.lead": "Two guests join the summit with a video at 17:20, right before the awards.", "gv.soon": "Video coming soon", "gv.see": "Watch the guest videos",
       "nav.apply": "Apply", "nav.about": "About", "nav.workshops": "Workshops", "nav.program": "Program", "nav.join": "Join", "nav.archive": "Archive", "ar.eyebrow": "Past summits", "ar.title": "Twelve <em>leaps</em> so far", "ar.site": "SITE", "ar.wayback": "ARCHIVE", "ar.source": "SOURCE", "ar.missing": "Not online yet", "ar.ed": "Summit", "nav.contact": "Contact",
       "ap.eyebrow": "Apply", "ap.title": "Apply & <em>Sessions</em>", "ap.lead": "Saturday 19 December workshops run in three sessions. See the sessions and rooms below, then pick yours in the application form.",
       "ap.btn": "Application form", "ap.soon": "The form link will be added in 1–2 days.", "ap.dev": "Every workshop needs a laptop or tablet.",
@@ -22,7 +22,7 @@
       "hero.hint": "move · click to collapse the wave", "hero.date": "Date",
       "hero.cta1": "Explore workshops", "hero.cta2": "Join the summit",
       "about.eyebrow": "Coding since 2013", "about.title": "A decade+ of<br><em>leaps</em>",
-      "about.p1": "Hisar Coding Summit was created to grow our students' potential through digital transformation. On 18–19 December 2026 the 13th annual summit, Quantum Leap, comes to Hisar Schools — organised by FRC Team 6431, in English and Turkish, taught by FabLab students to anyone who wants to learn.",
+      "about.p1": "Hisar Coding Summit was created to grow our students' potential through digital transformation. On 19 December 2026 the 13th annual summit, Quantum Leap, comes to Hisar Schools — organised by FRC Team 6431, in English and Turkish, taught by FabLab students to anyone who wants to learn.",
       "about.p2": "Hisar FabLab has been the heartbeat of innovation for over a decade: a maker space where creativity and collaboration turn ideas into real things.",
       "about.s1": "Editions", "about.s2": "Workshops", "about.s3": "Languages", "about.s4": "Since",
       "ws.eyebrow": (n, d) => `${n} workshops · ${d} days`, "ws.title": "Student <em>workshops</em>", "ws.search": "Search workshops…",
@@ -47,7 +47,7 @@
     tr: {
       "hero.org": "Düzenleyen", "ws.play": "Playground'u aç",
       "ask.eyebrow": "İletişim", "ask.title": "Aklında <em>soru mu var?</em>", "ask.text": "Atölyeler, kayıt ya da aklına takılan her şey için bize yaz, seve seve yardımcı oluruz.",
-      "ask.mail": "E-posta", "ask.phone": "Telefon", "ft.org": "Düzenleyen", "ft.prev": "Önceki summitler", "pg.label": "Playground",
+      "ask.mail": "E-posta", "ask.phone": "Telefon", "ft.org": "Düzenleyen", "ft.prev": "Önceki summitler", "pg.label": "Playground", "bk.label": "Atölye kitapçığı", "bk.tr": "Türkçe (PDF)", "bk.en": "İngilizce (PDF)", "gv.eyebrow": "Online konuklar", "gv.title": "Konuk <em>konuşmaları</em>", "gv.lead": "İki konuğumuz 17:20'de, ödül töreninden hemen önce videoyla zirveye katılıyor.", "gv.soon": "Video yakında", "gv.see": "Konuk videolarını izle",
       "nav.apply": "Başvuru", "nav.about": "Hakkında", "nav.workshops": "Atölyeler", "nav.program": "Program", "nav.join": "Katıl", "nav.archive": "Arşiv", "ar.eyebrow": "Önceki summitler", "ar.title": "Bugüne kadar 12 <em>sıçrama</em>", "ar.site": "SİTE", "ar.wayback": "ARŞİV", "ar.source": "KAYNAK", "ar.missing": "Henüz çevrimiçi değil", "ar.ed": "Summit", "nav.contact": "İletişim",
       "ap.eyebrow": "Başvuru", "ap.title": "Başvuru & <em>Seanslar</em>", "ap.lead": "19 Aralık Cumartesi atölyeleri üç seansta. Seansları ve sınıfları aşağıda gör, seçimini başvuru formunda yap.",
       "ap.btn": "Başvuru formu", "ap.soon": "Form linki 1–2 gün içinde eklenecek.", "ap.dev": "Tüm atölyeler için dizüstü bilgisayar veya tablet gereklidir.",
@@ -57,7 +57,7 @@
       "hero.hint": "fareni gezdir · dalgayı çökertmek için tıkla", "hero.date": "Tarih",
       "hero.cta1": "Atölyeleri keşfet", "hero.cta2": "Summit'e katıl",
       "about.eyebrow": "2013'ten beri kodluyoruz", "about.title": "On yılı aşkın<br><em>sıçrayış</em>",
-      "about.p1": "Hisar Coding Summit, öğrencilerimizin potansiyelini dijital dönüşümle büyütmek için doğdu. 13. zirvemiz Quantum Leap, 18–19 Aralık 2026'da Hisar Okulları'nda. FRC Takımı 6431 düzenliyor; atölyeleri FabLab öğrencileri veriyor, hem İngilizce hem Türkçe, öğrenmek isteyen herkes için.",
+      "about.p1": "Hisar Coding Summit, öğrencilerimizin potansiyelini dijital dönüşümle büyütmek için doğdu. 13. zirvemiz Quantum Leap, 19 Aralık 2026'da Hisar Okulları'nda. FRC Takımı 6431 düzenliyor; atölyeleri FabLab öğrencileri veriyor, hem İngilizce hem Türkçe, öğrenmek isteyen herkes için.",
       "about.p2": "Hisar FabLab, on yılı aşkın süredir inovasyonun kalbi atıyor. Burası yaratıcılığın ve iş birliğinin fikirleri gerçeğe dönüştürdüğü bir üretim atölyesi.",
       "about.s1": "Zirve", "about.s2": "Atölye", "about.s3": "Dil", "about.s4": "Kuruluş",
       "ws.eyebrow": (n, d) => `${n} atölye · ${d} gün`, "ws.title": "Öğrenci <em>atölyeleri</em>", "ws.search": "Atölye ara…",
@@ -93,7 +93,7 @@
     $$(".lang button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === lang)));
     $("#dateText").textContent = pick(S.dateLabel) || "TBA";
     $("#wsEyebrow").textContent = t("ws.eyebrow", WS.length, (S.program || []).length || 2);
-    buildMarquee(); renderChips(); renderGrid(); renderSessions(); renderProgram(); renderJoin(); renderLinks(); renderArchive(); tickCountdown();
+    buildMarquee(); renderChips(); renderGrid(); renderSessions(); renderProgram(); renderGuests(); renderJoin(); renderLinks(); renderArchive(); tickCountdown();
   }
   $$(".lang button").forEach(b => b.addEventListener("click", () => {
     lang = b.dataset.lang;
@@ -404,9 +404,13 @@
     $("#mNo").textContent = `${String(i + 1).padStart(2, "0")} · ${catName(w.cat)}`;
     $("#mTitle").textContent = pick(w.title);
     $("#mDesc").textContent = pick(w.desc);
-    $("#mMeta").innerHTML = `<span class="wmeta__k">${t("meta.level")}</span><span class="tags">${levelChips(w)}${deviceTag(w)}</span>`;
+    const bk = w.booklet ? ["tr", "en"].filter(l => w.booklet[l]).sort((a, b) => (a === lang ? -1 : b === lang ? 1 : 0))
+      .map(l => `<a class="bk" href="${esc(w.booklet[l])}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h11l5 5v11H4z"/><path d="M15 4v5h5M8 13h8M8 17h5"/></svg>${t("bk." + l)}</a>`).join("") : "";
+    $("#mMeta").innerHTML = `<span class="wmeta__k">${t("meta.level")}</span><span class="tags">${levelChips(w)}${deviceTag(w)}</span>`
+      + (bk ? `<div class="bkrow"><span class="wmeta__k">${t("bk.label")}</span>${bk}</div>` : "");
     const body = $("#mPg"); body.innerHTML = "";
     const make = (window.PLAYGROUNDS || {})[w.pg];
+    $(".pg", modal).hidden = !make;
     modal.classList.add("is-open"); modal.setAttribute("aria-hidden", "false");
     document.documentElement.classList.add("no-scroll");
     killPg = make ? make(body, (en, tr) => lang === "tr" ? tr : en) : null;
@@ -489,6 +493,18 @@
   $("#sessTabs").addEventListener("click", e => { const b = e.target.closest("button[data-s]"); if (b) { sess = +b.dataset.s; renderSessions(); } });
   $("#sessRooms").addEventListener("click", e => { const b = e.target.closest("[data-w]"); if (b) openWorkshop(+b.dataset.w, b); });
 
+  /* ---------------- guest videos ---------------- */
+  function renderGuests() {
+    const G = S.guestVideos || [], box = $("#guestGrid"); if (!box) return;
+    box.innerHTML = G.map(g => {
+      const src = g.src || "", yt = src.match(/(?:youtu\.be\/|v=|embed\/)([\w-]{11})/);
+      const media = !src ? `<div class="gv__soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9.5v5l4.5-2.5z"/></svg><span>${t("gv.soon")}</span></div>`
+        : yt ? `<iframe src="https://www.youtube-nocookie.com/embed/${yt[1]}" title="${esc(pick(g.name))}" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>`
+        : `<video src="${esc(src)}" controls preload="metadata" playsinline></video>`;
+      return `<figure class="gv"><div class="gv__media">${media}</div><figcaption>${esc(pick(g.name))}</figcaption></figure>`;
+    }).join("");
+  }
+
   /* ---------------- program ---------------- */
   let day = 0;
   function renderProgram() {
@@ -499,7 +515,8 @@
     tabs.innerHTML = P.map((d, i) => `<button type="button" role="tab" aria-selected="${i === day}" data-d="${i}">${esc(pick(d.label))}</button>`).join("");
     tl.innerHTML = (P[day].slots || []).map(s => {
       const k = ["break", "session", "event"].includes(s.kind) ? ` slot--${s.kind}` : "";
-      const link = s.kind === "session" && s.session != null ? `<a class="slot__link" href="#apply" data-sess="${+s.session}">${t("ap.seeSessions")} →</a>` : "";
+      const link = s.kind === "session" && s.session != null ? `<a class="slot__link" href="#apply" data-sess="${+s.session}">${t("ap.seeSessions")} →</a>`
+        : s.guests ? `<a class="slot__link" href="#guests">${t("gv.see")} →</a>` : "";
       return `<div class="slot${k}"><time>${esc(s.time)}</time><div><b>${esc(pick(s.title))}</b>${pick(s.note) ? `<small>${esc(pick(s.note))}</small>` : ""}${link}</div></div>`;
     }).join("");
   }
